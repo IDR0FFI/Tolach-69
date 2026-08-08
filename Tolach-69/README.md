@@ -1,7 +1,6 @@
-This is a Kicad Template project (that also happens to be a dev-board) for the STM32F072CBT6.
+A 69-key keyboard(compatible in 70-key) format. Compact and Sleek.
+I will update it later on.
 
-***THIS PROJECT IS NOT PIN-COMPATIBLE OR PHYSICALLY COMPATIBLE WITH PROJECTS THAT USE A BLACKPILL OR ANY OTHER STM DEV-BOARD***
+Here is the main gist 69-keys, per key led, STM32F072CBT6 controller, 128x32 OLED display, topmost-right 4 keys are configurable(need to make firmware still missing)
 
-**THIS IS NOT A BLACKPILL OR BLUEPILL REPLACEMENT**
-
-****See this video for turning this template into a BlackPill-compatible dev board:**** https://youtu.be/LvX-Us9VZM0
+And most of all still in development stage.
