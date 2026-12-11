@@ -6,7 +6,7 @@ A custom mechanical keyboard PCB based on the STM32F072.
 
 - STM32F072 MCU
 - USB Type-C
-- QMK firmware support
+- QMK firmware to be added(needs testing..)
 - WS2812B-2020 RGB LED support
 - Optional OLED display
 - Custom PCB layout and routing
